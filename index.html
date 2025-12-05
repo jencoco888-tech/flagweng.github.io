@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AR Face Track</title>
+
+  <!-- MindAR CDN，不需APP KEY 就能用 -->
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-face.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-face.css">
+
+  <style>
+    body, html {
+      margin: 0;
+      overflow: hidden;
+      background-color: black;
+    }
+
+    .myImage {
+      width: 260px; /* 🟢大小=Medium 你指定的 */
+    }
+  </style>
+</head>
+<body>
+
+  <mindar-face-ar>
+    <mindar-face-camera></mindar-face-camera>
+    <mindar-face-scene>
+
+      <!-- 📌 貓貼圖追蹤臉部（鼻子為基準點） -->
+      <img src="main.png" class="myImage"
+       mindar-face-target="nose"
+       position="0 0.25 0"
+       rotation="0 0 0"/>
+
+    </mindar-face-scene>
+  </mindar-face-ar>
+
+</body>
+</html>
